@@ -22,3 +22,5 @@ No test results taken.
 # Discussion
 Screenshot of the programming blocks – Might be useful in your discussion of how things work.
 
+The logic of our app was fairly simple. After the user has entered their check amount and desired tip, the two values were multiplied together, then added to the initial check value. The total was printed to the screen as the user's final check total.
+
