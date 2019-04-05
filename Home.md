@@ -15,7 +15,11 @@ Android emulator software
 Assembly Procedures will focus on programming and needs to display both layout and blocks.
 
 # Test Procedures
+The first step for creating the app was to determine the input modes required for the task to be completed. Text boxes were used for custom bill and tip amounts and buttons were used for various common tip amounts. The calculation used within the code is a simple percentage multiplication to determine a tip on a bill. The code used for the app is shown below. 
+
 ![](https://github.com/jtni225/BAE305-Sp19-Lab9/blob/master/Code.png)
+
+To avoid confusion, both the required tip amount and final bill, based on the inputs of the user, is displayed below the input options. This is to maximize convenience and usability of the app.
 # Test Results
 No test results taken. 
 
