@@ -15,7 +15,7 @@ Android emulator software
 Assembly Procedures will focus on programming and needs to display both layout and blocks.
 
 # Test Procedures
-!https://github.com/jtni225/BAE305-Sp19-Lab9/blob/master/Code.png
+![](https://github.com/jtni225/BAE305-Sp19-Lab9/blob/master/Code.png)
 # Test Results
 No test results taken. 
 
