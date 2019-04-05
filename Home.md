@@ -21,10 +21,12 @@ The first step for creating the app was to determine the input modes required fo
 
 To avoid confusion, both the required tip amount and final bill, based on the inputs of the user, is displayed below the input options. This is to maximize convenience and usability of the app.
 # Test Results
-No test results taken. 
+Below are screenshots of the app successfully calculating one of the preset tips as well as a custom tip.
+
+![](https://github.com/jtni225/BAE305-Sp19-Lab9/blob/master/20.png)
+
+![](https://github.com/jtni225/BAE305-Sp19-Lab9/blob/master/Custon20%Tip.png)
 
 # Discussion
-Screenshot of the programming blocks – Might be useful in your discussion of how things work.
-
 The logic of our app was fairly simple. After the user has entered their check amount and desired tip, the two values were multiplied together, then added to the initial check value. The total was printed to the screen as the user's final check total.
 
