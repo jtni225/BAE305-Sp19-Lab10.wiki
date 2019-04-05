@@ -3,7 +3,7 @@
 # By: Amelia Bolin, James Nichols, and Thomas Ruggles
 
 # Summary
-The purpose of this lab was to create a functioning application for an Android device. Our group chose to create an app for customers at a restaurant to use. Our app asks the user to enter their check amount, and provides quick options for a 10%, and 15%, or 20% tip. The app then prints the user's final total. There is also an option to enter a custom tip percentage if the user wishes. 
+The purpose of this lab was to create a functioning application for an Android device. Our group chose to create an app for customers at a restaurant to use to calculate their tip amount. Our app asks the user to enter their check amount, and provides quick options for a 10%, and 15%, or 20% tip. The app then prints the user's final total. There is also an option to enter a custom tip percentage if the user wishes. 
 
 # Materials
 Android emulator software
