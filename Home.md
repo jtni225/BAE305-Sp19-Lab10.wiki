@@ -8,7 +8,8 @@ The purpose of this lab was to create a functioning application for an Android d
 # Materials
 Android emulator software
 
-# Assembly Procedures- Assembly Procedures will focus on programming and needs to display both layout and blocks.
+# Assembly Procedures- 
+Assembly Procedures will focus on programming and needs to display both layout and blocks.
 
 # Test Procedures
 
@@ -16,4 +17,5 @@ Android emulator software
 No test results taken. 
 
 # Discussion
+Screenshot of the programming blocks – Might be useful in your discussion of how things work.
 
