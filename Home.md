@@ -25,7 +25,7 @@ Below are screenshots of the app successfully calculating one of the preset tips
 
 ![](https://github.com/jtni225/BAE305-Sp19-Lab9/blob/master/20.png)
 
-![](https://github.com/jtni225/BAE305-Sp19-Lab9/blob/master/Custon20%Tip.png)
+![](https://github.com/jtni225/BAE305-Sp19-Lab10/blob/master/Custom%20Tip.png)
 
 # Discussion
 The logic of our app was fairly simple. After the user has entered their check amount and desired tip, the two values were multiplied together, then added to the initial check value. The total was printed to the screen as the user's final check total.
